@@ -4,6 +4,7 @@
 			"Beginneruser",
 			"FarsiNevis",
 			"Jeeputer",
+			"LProfo",
 			"Mohammad ebz",
 			"Saadat"
 		]
@@ -12,6 +13,7 @@
 	"tinymce-editsource": "ویرایش مبدأ",
 	"tinymce-editsectionsource": "ویرایش مبدأ",
 	"tinymce-upload-caption": "برنگاشت",
+	"tinymce-upload-link": "پیوند",
 	"tinymce-upload-title-general": "جزئیات پرونده",
 	"tinymce-upload-title-image": "ویژگی‌های تصویر",
 	"tinymce-upload-source-label": "منبع",
@@ -20,6 +22,7 @@
 	"tinymce-link-link-list-label": "فهرست پیوند",
 	"tinymce-link-type-external": "بیرونی",
 	"tinymce-link-type-internal": "درونی",
+	"tinymce-link": "پیوند",
 	"tinymce-reference-enterReferenceContent": "ارجاع خالی",
 	"tinymce-empty-reference": "ارجاع خالی",
 	"tinymce-yes": "بله",
